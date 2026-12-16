@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>dutu · 하루에 두 가지만</title>
+<meta name="description" content="하기 싫지만 해야 하는 일 하나, 나를 기분 좋게 하는 일 하나. 더 많이 하게 돕는 앱이 아니라, 다시 시작하게 돕는 앱.">
+<meta property="og:title" content="dutu · 하루에 두 가지만">
+<meta property="og:description" content="하기 싫지만 해야 하는 일 하나, 나를 기분 좋게 하는 일 하나.">
+<meta property="og:image" content="https://dutu.app/img/icon.png">
+<link rel="icon" href="/favicon.png">
+<style>
+  @font-face { font-family: SG; src: url("/fonts/SpaceGrotesk.ttf"); font-display: swap; }
+  :root { --ink:#111; --body:#3c3c3c; --muted:#5f5f5f; --line:#e0e0e0; --paper:#f2f2f2; --accent:#ffdd00; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #fff; color: var(--body); font: 17px/1.7 -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", "Segoe UI", Roboto, sans-serif; word-break: keep-all; }
+  .bar { height: 6px; background: var(--accent); }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 0 24px; }
+  header { display: flex; align-items: center; justify-content: space-between; padding: 22px 0; }
+  .brand { font-family: SG, sans-serif; font-weight: 700; font-size: 22px; color: var(--ink); text-decoration: none; }
+  header nav a { color: var(--muted); font-size: 14px; margin-left: 16px; text-decoration: none; }
+  .hero { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 48px; align-items: center; padding: 40px 0 72px; }
+  h1 { color: var(--ink); font-size: 52px; line-height: 1.2; letter-spacing: -1.5px; margin: 0; }
+  .lead { color: var(--ink); font-size: 21px; margin: 20px 0 0; }
+  .sub { color: var(--muted); margin: 12px 0 0; }
+  .cta { display: inline-block; margin-top: 32px; background: var(--ink); color: #fff; padding: 16px 26px; font-weight: 700; text-decoration: none; border-radius: 4px; }
+  .cta small { display: block; font-weight: 400; color: #cfcfcf; font-size: 13px; }
+  .phone { border: 1px solid var(--line); border-radius: 28px; overflow: hidden; max-width: 340px; justify-self: center; }
+  .phone img { display: block; width: 100%; }
+  .band { background: var(--paper); padding: 72px 0; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  .card { background: #fff; border-radius: 6px; padding: 28px; }
+  .num { font-family: SG, sans-serif; font-weight: 300; font-size: 44px; line-height: 1; color: var(--ink); }
+  .card h3 { color: var(--ink); font-size: 20px; margin: 14px 0 6px; }
+  .card p { margin: 0; }
+  h2 { color: var(--ink); font-size: 32px; letter-spacing: -0.8px; margin: 0 0 12px; }
+  .points { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 32px; }
+  .points div { border-top: 2px solid var(--ink); padding-top: 14px; }
+  .points b { color: var(--ink); display: block; margin-bottom: 4px; }
+  .year { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 48px; align-items: center; padding: 72px 0; }
+  .en { border-top: 1px solid var(--line); padding: 48px 0; color: var(--muted); }
+  .en b { color: var(--ink); }
+  footer { border-top: 1px solid var(--line); padding: 28px 0 48px; font-size: 14px; color: var(--muted); }
+  footer a { color: var(--ink); margin-right: 16px; }
+  @media (max-width: 760px) {
+    h1 { font-size: 38px; }
+    .hero, .year, .two, .points { grid-template-columns: 1fr; }
+    .year .phone { order: 2; }
+  }
+</style>
+</head>
+<body>
+<div class="bar"></div>
+<div class="wrap">
+  <header>
+    <a class="brand" href="/">dutu</a>
+    <nav><a href="/privacy/">개인정보처리방침</a><a href="#en">English</a></nav>
+  </header>
+
+  <section class="hero">
+    <div>
+      <h1>하루에<br>두 가지만</h1>
+      <p class="lead">더 많이 하게 돕는 앱이 아니라,<br>다시 시작하게 돕는 앱이에요.</p>
+      <p class="sub">할 일 목록이 길어서 시작도 못 한 날이 있었다면,<br>오늘은 두 가지만 적어 보세요.</p>
+      <a class="cta" href="https://play.google.com/store/apps/details?id=com.twotomorrow">Google Play에서 받기<small>Android</small></a>
+    </div>
+    <div class="phone"><img src="/img/today.png" alt="dutu 오늘 화면: 두 가지 할 일과 끝낸 날이 노랗게 표시된 달력"></div>
+  </section>
+</div>
+
+<section class="band">
+  <div class="wrap">
+    <div class="two">
+      <div class="card"><div class="num">01</div><h3>하기 싫지만 해야 하는 일</h3><p>미뤄 둔 일을 아주 작게. 책상 위 물건 세 개만 정리하기처럼.</p></div>
+      <div class="card"><div class="num">02</div><h3>나를 기분 좋게 하는 일</h3><p>라테 한 잔, 10분 산책. 매일 같은 일이어도 괜찮아요.</p></div>
+    </div>
+    <div class="points">
+      <div><b>둘 다 못 해도 괜찮아요</b>하나만 해도 그날은 해낸 날이에요.</div>
+      <div><b>뭘 할지 모르겠다면</b>예시를 누르면 바로 적혀요.</div>
+      <div><b>조용한 알림</b>원할 때만, 하루 한 번, 소리 없이.</div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <section class="year">
+    <div class="phone"><img src="/img/year.png" alt="dutu 1년 기록 화면: 해낸 날이 노란 칸으로 쌓인 모습"></div>
+    <div>
+      <h2>하루하루가 쌓여요</h2>
+      <p>끝낸 날은 달력에 노랗게 남아요. 한 달, 1년이 지나면 기록한 날과 해낸 일을 한눈에 돌아볼 수 있어요.</p>
+      <p class="sub">적은 할 일은 내 휴대폰에만 저장돼요. 회원가입도 없어요.</p>
+    </div>
+  </section>
+
+  <section class="en" id="en" lang="en">
+    <p><b>dutu · Just two things a day.</b> One thing you'd rather avoid, one thing that makes you feel good. Not an app to help you do more, but one that helps you start again. Your tasks stay on your phone; no sign-up. Available in English, Korean and Japanese.</p>
+  </section>
+
+  <footer>
+    <a href="/privacy/">개인정보처리방침 · Privacy</a><a href="mailto:hello@dutu.app">hello@dutu.app</a>
+  </footer>
+</div>
+</body>
+</html>
